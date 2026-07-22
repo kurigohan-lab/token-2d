@@ -1,0 +1,30 @@
+{
+  "id": "token-2d",
+  "title": "Token 2D",
+  "description": "2D-style token depth sorting, token-to-token movement blocking, and automatic horizontal facing.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "OpenAI"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/token-2d.js"
+  ],
+  "styles": [
+    "styles/token-2d.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "license": "LICENSE",
+  "readme": "README.md"
+}
